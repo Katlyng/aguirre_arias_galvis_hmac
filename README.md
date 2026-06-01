@@ -11,13 +11,11 @@ Message Authentication Code) para verificar la integridad de mensajes.
 
 ## Instalación
 
-1.  Clonar o descargar el proyecto:
+1.  Descargar o clonar el proyecto en tu computadora
 
-    ``` bash
-    cd c:\Users\Lenovo\Downloads\proyecto_hmac
-    ```
+2.  Abrir una terminal en la carpeta del proyecto
 
-2.  Instalar dependencias:
+3.  Instalar dependencias:
 
     ``` bash
     pip install flask
@@ -25,15 +23,17 @@ Message Authentication Code) para verificar la integridad de mensajes.
 
 ## Ejecución
 
-Iniciar la aplicación:
+1.  Ejecutar la aplicación desde la terminal:
 
-``` bash
-python app.py
-```
+    ``` bash
+    python app.py
+    ```
 
-Abrir en el navegador:
+2.  Abrir el navegador en:
 
-    http://127.0.0.1:5000
+    ``` 
+    http://localhost:5000
+    ```
 
 ## Usuarios Precargados
 
@@ -73,13 +73,20 @@ Abrir en el navegador:
 
 ## Estructura del Proyecto
 
-    proyecto_hmac/
+    hmac-hashesconsal/
     ├── app.py                    # Aplicación principal Flask
     ├── users.db                  # Base de datos SQLite
+    ├── crypto/
+    │   ├── __init__.py
+    │   ├── hmac_sha256.py       # Implementación de HMAC-SHA256
+    │   └── sha256.py            # Implementación de SHA256
     ├── database/
-    │   └── db.py                 # Gestión de base de datos
+    │   ├── __init__.py
+    │   └── db.py                # Gestión de base de datos
     ├── services/
-    │   └── hmac_service.py       # Lógica de HMAC
+    │   ├── __init__.py
+    │   ├── auth_service.py      # Servicio de autenticación
+    │   └── hmac_service.py      # Lógica de HMAC
     └── templates/
         ├── index.html            # Página de registro
         ├── login.html            # Página de login
